@@ -1,0 +1,79 @@
+{
+	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "酒快送"
+				// "navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/mine/index",
+			"style": {
+				"navigationBarTitleText": "我的"
+				// "navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/category/index",
+			"style": {
+				"navigationBarTitleText": "全部分类"
+				// "navigationStyle": "custom"
+			}
+		},
+		{
+			"path": "pages/cart/index",
+			"style": {
+				"navigationBarTitleText": "购物车"
+				// "navigationStyle": "custom"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "酒快送",
+		"navigationBarBackgroundColor": "#ffffff", // 导航栏背景色
+		"backgroundColor": "#fff", // 下拉刷新背景色
+		"backgroundTextStyle": "light", // 下拉loading样式 dark/light
+		"navigationStyle": "default", // custom 自定义导航栏（隐藏原生导航）
+		"h5": {
+			"navigationBarTitleText": "H5专属标题"
+		},
+		"app-plus": {},
+		"mp-weixin": {}
+	},
+	"uniIdRouter": {},
+	"tabBar": {
+		"custom": true,
+		"color": "#666", // 未选中文字颜色
+		"selectedColor": "#c92228", // 选中文字颜色
+		"backgroundColor": "#fff", // tab栏背景
+		"borderStyle": "black", // 顶部边框 black/white
+		// "iconWidth": "24px", // 图标尺寸
+		"list": [{
+				"pagePath": "pages/index/index", // 必须在pages中注册
+				// "text": "首页"
+				"iconPath": "static/home.png", // 未选中图标
+				"selectedIconPath": "static/home-active.png" // 选中图标
+			},
+			{
+				"pagePath": "pages/category/index",
+				// "text": "分类"
+				"iconPath": "static/category.png",
+				"selectedIconPath": "static/category-active.png"
+			},
+			{
+				"pagePath": "pages/cart/index",
+				// "text": "购物车"
+				"iconPath": "static/cart.png",
+				"selectedIconPath": "static/cart-active.png"
+			},
+			{
+				"pagePath": "pages/mine/index",
+				// "text": "我的"
+				"iconPath": "static/user.png",
+				"selectedIconPath": "static/user-active.png"
+			}
+		]
+	}
+}
